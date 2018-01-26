@@ -1,10 +1,20 @@
 ### Q: What is Blazor?
 
-Blazor is a single page web app framework built on .NET that runs in the browser via WebAssembly. To see Blazor in action check out Steve Sanderson’s [prototype demo at NDC Oslo](https://www.youtube.com/watch?v=MiLAE6HMr10&feature=youtu.be&t=31m45s).
+Blazor is a single page web app framework built on .NET that runs in the browser via WebAssembly. 
+
+To see Blazor in action check out Steve Sanderson’s [prototype demo at NDC Oslo](https://www.youtube.com/watch?v=MiLAE6HMr10&feature=youtu.be&t=31m45s).
 
 ### Q: I'm new to .NET. What's .NET?
 
 [.NET](https://dot.net) is a free, cross-platform, open source developer platform for building many different types of applications (desktop, mobile, games, web). .NET includes a managed runtime, a standard set of [libraries](https://docs.microsoft.com/en-us/dotnet/api/?view=netstandard-2.0), and support for multiple modern programming languages: [C#](https://docs.microsoft.com/en-us/dotnet/csharp/), [F#](https://docs.microsoft.com/en-us/dotnet/fsharp/), and [VB](https://docs.microsoft.com/en-us/dotnet/visual-basic/). You can [get started with .NET in 10 min](https://www.microsoft.com/net/learn/get-started).
+
+### Q: Why would I use .NET for web development?
+
+Using .NET in the browser offers many advantages that can help make web development easier and more productive: 
+- **Stable and consistent**: .NET offers standard APIs, tools, and build infrastructure across all .NET platforms that are stable, feature rich, and easy to use. 
+- **Modern innovative languages**: .NET languages like [C#](https://docs.microsoft.com/en-us/dotnet/csharp/) and [F#](https://docs.microsoft.com/en-us/dotnet/fsharp/) make programming a joy and keep getting better with innovative new language features. 
+- **Industry leading tools**: The [Visual Studio](https://visualstudio.com) product family provides a great .NET development experience on Windows, Linux, and macOS. 
+- **Fast and scalable**: .NET has a long history of performance, reliability, and security on the server. Using .NET as a full-stack solution makes it easier to scale your applications.
 
 ### Q: How can you run .NET in a web browser?
 
