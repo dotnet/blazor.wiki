@@ -77,3 +77,7 @@ For older browsers that don't support WebAssembly Blazor will fallback to using 
 ### Q: Don't you need features like garbage collection and threading added to WebAssembly to make this work?
 
 No, WebAssembly in its current state is sufficient. The .NET runtime handles its own garbage collection and threading concerns.
+
+### Q: Where does the name "Blazor" come from?
+
+Blazor makes heavy use of [Razor](https://docs.microsoft.com/en-us/aspnet/core/mvc/views/razor), a markup syntax for HTML and C#. Browser + Razor = Blazor! When pronounced, it is also the name of a swanky jacket worn by hipsters that have excellent taste in fashion, style, and programming languages.
