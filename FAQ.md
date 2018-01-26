@@ -34,17 +34,17 @@ Blazor will support all of the features of a modern single page app framework:
 - Ability to run on older (non-WebAssembly) browsers via asm.js
 - Publishing and app size trimming
 
-### Q: Does Blazor work with ASP.NET Core?
-
-Yes! Blazor integrates with [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/) to provide a seamless and consistent full-stack web development solution.
-
 ### Q: Can I use Blazor without running .NET on the server?
 
 Yes, a Blazor application can be deployed as a set of static files without the need for any .NET support on the server.
 
+### Q: Can I use Blazor with ASP.NET Core on the server?
+
+Yes! Blazor optionally integrates with [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/) to provide a seamless and consistent full-stack web development solution.
+
 ### Q: Is Blazor a .NET port of an existing JavaScript framework?
 
-Blazor is inspired by existing modern single page app frameworks, like React, but is also a new framework in its own right.
+Blazor is inspired by existing modern single page app frameworks, like React, Angular, and Vue, but is also a new framework in its own right.
 
 ### Q: How can I try out Blazor?
 
@@ -52,7 +52,7 @@ Blazor is currently an experimental project and in the early stages of developme
 
 ### Q: Why is Blazor an "experimental" project?
 
-Blazor is an experimental project because there are still lots of questions to answer about it's viability and appeal. The purposes of this initial experimental phase is to work through the any outstanding technical issues, to gauge interest and to listen to feedback. While we are optimistic about Blazor's future, at this time Blazor is not a committed product and should be considered pre-alpha.
+Blazor is an experimental project because there are still lots of questions to answer about its viability and appeal. The purposes of this initial experimental phase is to work through the any outstanding technical issues, to gauge interest and to listen to feedback. While we are optimistic about Blazor's future, at this time Blazor is not a committed product and should be considered pre-alpha.
 
 ### Q: Is this Silverlight all over again?
 
@@ -84,7 +84,7 @@ Yes, Blazor applications can call into JavaScript through JavaScript interop API
 
 ### Q: Can I access the DOM from a Blazor app?
 
-Not directly, but you can access the DOM through JavaScript interop. However, Blazor is a component based framework that minimizes the need to access the DOM directly.
+You can access the DOM through JavaScript interop from .NET code. However, Blazor is a component based framework that minimizes the need to access the DOM directly.
 
 ### Q: Where does the name "Blazor" come from?
 
