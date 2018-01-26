@@ -1,6 +1,6 @@
 ### Q: What is Blazor?
 
-Blazor is a single page web app framework built on .NET that runs in the browser via WebAssembly
+Blazor is a single page web app framework built on .NET that runs in the browser via WebAssembly. To see Blazor in action check out Steve Sanderson’s [prototype demo at NDC Oslo](https://www.youtube.com/watch?v=MiLAE6HMr10&feature=youtu.be&t=31m45s).
 
 ### Q: I'm new to .NET. What's .NET?
 
@@ -16,7 +16,7 @@ No, a Blazor app consists of normal compiled .NET assemblies that get downloaded
 
 ### Q: Wouldn't the app download size be huge if it also includes a .NET runtime?
 
-Not necessarily. .NET runtimes can come in all shapes in sizes. Early Blazor prototypes used a compact .NET runtime (including assembly execution, garbage collection, threading) that compiled to a *mere 60KB* of WebAssembly. Blazor now runs on Mono, which is currently significantly larger, but opportunities for size optimization abound, including merging and trimming the runtime and application binaries. Other potential download size mitigations include caching and using a CDN.
+Not necessarily. .NET runtimes come in all shapes in sizes. Early Blazor prototypes used a compact .NET runtime (including assembly execution, garbage collection, threading) that compiled to a *mere 60KB* of WebAssembly. Blazor now runs on Mono, which is currently significantly larger, but opportunities for size optimization abound, including merging and trimming the runtime and application binaries. Other potential download size mitigations include caching and using a CDN.
 
 ### Q: What features will Blazor support?
 
@@ -33,6 +33,14 @@ Blazor will support all of the features of a modern single page app framework:
 - Rich IntelliSense and tooling
 - Ability to run on older (non-WebAssembly) browsers via asm.js
 - Publishing and app size trimming
+
+### Q: Does Blazor work with ASP.NET Core?
+
+Yes! Blazor integrates with ASP.NET Core to provide a seamless and consistent full-stack web development solution.
+
+### Q: Can I use Blazor without running .NET on the server?
+
+Yes, a Blazor application can be deployed as a set of static files without the need for any .NET support on the server.
 
 ### Q: Is Blazor a .NET port of an existing JavaScript framework?
 
