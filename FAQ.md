@@ -14,3 +14,18 @@ Blazor is inspired by existing modern single page app frameworks, like React, bu
 
 No, Blazor is a .NET web framework based on HTML and CSS that runs in the browser using open web standards. It requires no plugin and works on mobile devices and older browsers.
 
+### Q: How can you run .NET in a web browser?
+
+Running .NET in the browser in made possible by a relatively new standardized web technology called [WebAssembly](http://webassembly.org). WebAssembly is a "portable, size- and load-time-efficient format suitable for compilation to the web." Code compiled to WebAssembly can run in any browser at native speeds. To run .NET binaries in a web browser we use a .NET runtime (specifically [Mono](http://www.mono-project.com/news/2017/08/09/hello-webassembly/) in this case) that has been compiled to WebAssembly.
+
+### Q: Is WebAssembly supported in all browsers?
+
+Yes, WebAssembly has achieved cross-browser consensus [all modern browsers now support WebAssembly](https://caniuse.com/#search=webassembly)
+
+### Q: Does Blazor work on mobile browsers?
+
+Yes, modern mobile browsers also support WebAssembly.
+
+### Q: What about older browsers that don't support WebAssembly? For example, does Blazor work in IE?
+
+For older browsers that don't support WebAssembly Blazor will fallback to using an [asm.js](http://asmjs.org/) based .NET runtime. Using asm.js is slower and has a larger download size, but is still quite functional.
