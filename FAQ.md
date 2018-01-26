@@ -36,7 +36,7 @@ Blazor will support all of the features of a modern single page app framework:
 
 ### Q: Does Blazor work with ASP.NET Core?
 
-Yes! Blazor integrates with ASP.NET Core to provide a seamless and consistent full-stack web development solution.
+Yes! Blazor integrates with [ASP.NET Core](https://docs.microsoft.com/en-us/aspnet/core/) to provide a seamless and consistent full-stack web development solution.
 
 ### Q: Can I use Blazor without running .NET on the server?
 
@@ -52,7 +52,7 @@ Blazor is currently an experimental project and in the early stages of developme
 
 ### Q: Why is Blazor an "experimental" project?
 
-Blazor is an experimental project because there are still lots of questions to answer about it's viability and appeal. While we are optimistic about Blazor's future, at this time Blazor is not a committed product and should be considered pre-alpha. The purposes of this initial experimental phase is to work through the any outstanding technical issues, to gauge interest and to listen to feedback.
+Blazor is an experimental project because there are still lots of questions to answer about it's viability and appeal. The purposes of this initial experimental phase is to work through the any outstanding technical issues, to gauge interest and to listen to feedback. While we are optimistic about Blazor's future, at this time Blazor is not a committed product and should be considered pre-alpha.
 
 ### Q: Is this Silverlight all over again?
 
@@ -68,7 +68,7 @@ Yes, WebAssembly has achieved cross-browser consensus and [all modern browsers n
 
 ### Q: Does Blazor work on mobile browsers?
 
-Yes, modern mobile browsers also support WebAssembly.
+Yes, [modern mobile browsers also support WebAssembly](https://caniuse.com/#search=webassembly).
 
 ### Q: What about older browsers that don't support WebAssembly? For example, does Blazor work in IE?
 
