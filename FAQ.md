@@ -64,7 +64,7 @@ No, Blazor is a web framework based on HTML, CSS, and other standard web technol
 
 ### Q: Is WebAssembly supported in all browsers?
 
-Yes, WebAssembly has achieved cross-browser consensus [all modern browsers now support WebAssembly](https://caniuse.com/#search=webassembly)
+Yes, WebAssembly has achieved cross-browser consensus and [all modern browsers now support WebAssembly](https://caniuse.com/#search=webassembly)
 
 ### Q: Does Blazor work on mobile browsers?
 
@@ -77,6 +77,14 @@ For older browsers that don't support WebAssembly Blazor will fallback to using 
 ### Q: Don't you need features like garbage collection and threading added to WebAssembly to make this work?
 
 No, WebAssembly in its current state is sufficient. The .NET runtime handles its own garbage collection and threading concerns.
+
+### Q: Can I use existing JavaScript libraries with Blazor?
+
+Yes, Blazor applications can call into JavaScript through JavaScript interop APIs. 
+
+### Q: Can I access the DOM from a Blazor app?
+
+Not directly, but you can access the DOM through JavaScript interop. However, Blazor is a component based framework that minimizes the need to access the DOM directly.
 
 ### Q: Where does the name "Blazor" come from?
 
