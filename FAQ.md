@@ -86,7 +86,7 @@ For older browsers that don't support WebAssembly Blazor will fallback to using 
 
 ### Q: Can I use .NET Standard libraries with Blazor?
 
-Yes, the .NET runtime used for Blazor supports .NET Standard 2.0.
+Yes, the .NET runtime used for Blazor supports .NET Standard 2.0. APIs that aren't supported in the browser throw `NotSupportedExceptions`.
 
 ### Q: Don't you need features like garbage collection and threading added to WebAssembly to make this work?
 
