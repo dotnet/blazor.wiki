@@ -84,6 +84,10 @@ Yes, [modern mobile browsers also support WebAssembly](https://caniuse.com/#sear
 
 For older browsers that don't support WebAssembly Blazor will fallback to using an [asm.js](http://asmjs.org/) based .NET runtime. Using asm.js is slower and has a larger download size, but is still quite functional.
 
+### Q: Can I use .NET Standard libraries with Blazor?
+
+Yes, the .NET runtime used for Blazor supports .NET Standard 2.0.
+
 ### Q: Don't you need features like garbage collection and threading added to WebAssembly to make this work?
 
 No, WebAssembly in its current state is sufficient. The .NET runtime handles its own garbage collection and threading concerns.
