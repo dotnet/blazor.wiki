@@ -44,12 +44,6 @@ Blazor will support all of the features of a modern single page app framework:
 - Ability to run on older (non-WebAssembly) browsers via asm.js
 - Publishing and app size trimming
 
-### Q: Why Mono? Why not .NET Core or CoreRT?
-
-[Mono](http://www.mono-project.com/) is a Microsoft sponsored open source implementation of the .NET Framework. Mono is used by [Xamarin](https://www.xamarin.com) for building native client apps for Android, iOS, and macOS and also by [Unity](https://unity3d.com/) for game development. Microsoft’s Xamarin team [announced](http://www.mono-project.com/news/2017/08/09/hello-webassembly/) their plans to support WebAssembly and they have been making steady [progress](http://www.mono-project.com/news/2018/01/16/mono-static-webassembly-compilation/). Because Blazor is a client-side web UI framework targeted at WebAssembly, Mono is a natural fit.
-
-By comparison, [.NET Core](https://dot.net/core) is primarily used for server applications and for cross-platform console apps. .NET Core can be use for creating an ASP.NET Core backend for a Blazor app, but not for building the client app itself. [CoreRT](https://github.com/dotnet/corert) is a .NET Core runtime optimized for AoT compilation and while it has [WebAssembly aspirations](https://github.com/dotnet/corert) the project is still a work in progress and not a shipping product. 
-
 ### Q: Can I use Blazor without running .NET on the server?
 
 Yes, a Blazor application can be deployed as a set of static files without the need for any .NET support on the server.
@@ -105,6 +99,12 @@ Yes, Blazor applications can call into JavaScript through JavaScript interop API
 ### Q: Can I access the DOM from a Blazor app?
 
 You can access the DOM through JavaScript interop from .NET code. However, Blazor is a component based framework that minimizes the need to access the DOM directly.
+
+### Q: Why Mono? Why not .NET Core or CoreRT?
+
+[Mono](http://www.mono-project.com/) is a Microsoft sponsored open source implementation of the .NET Framework. Mono is used by [Xamarin](https://www.xamarin.com) for building native client apps for Android, iOS, and macOS and also by [Unity](https://unity3d.com/) for game development. Microsoft’s Xamarin team [announced](http://www.mono-project.com/news/2017/08/09/hello-webassembly/) their plans to support WebAssembly and they have been making steady [progress](http://www.mono-project.com/news/2018/01/16/mono-static-webassembly-compilation/). Because Blazor is a client-side web UI framework targeted at WebAssembly, Mono is a natural fit.
+
+By comparison, [.NET Core](https://dot.net/core) is primarily used for server applications and for cross-platform console apps. .NET Core can be use for creating an ASP.NET Core backend for a Blazor app, but not for building the client app itself. [CoreRT](https://github.com/dotnet/corert) is a .NET Core runtime optimized for AoT compilation and while it has [WebAssembly aspirations](https://github.com/dotnet/corert) the project is still a work in progress and not a shipping product. 
 
 ### Q: Where does the name "Blazor" come from?
 
