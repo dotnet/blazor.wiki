@@ -58,7 +58,7 @@ Blazor is inspired by existing modern single page app frameworks, like React, An
 
 ### Q: How can I try out Blazor?
 
-Blazor is currently an experimental project and in the early stages of development. While we hope to have something that you can download and install soon, there isn't a download available at this time. If you’re keen, you can clone the repo, build it, and run the tests.
+To build your first Blazor web app check out our [getting started guide](https://aka.ms/install-blazor).
 
 ### Q: Why is Blazor an "experimental" project?
 
