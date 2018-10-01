@@ -1,8 +1,11 @@
+- [ ] Update survey links in templates
 - [ ] Create final release build with correct version numbers
+- [ ] Perform final manual verification of VSIX/packages, including that they are all signed
 - [ ] Upload packages to nuget.org
 - [ ] Upload VSIX to VS marketplace
+- [ ] Wait for nuget.org to re-index and show new package versions
 - [ ] Publish updated docs (conceptual and API)
 - [ ] Create release tag and release on the Blazor repo
 - [ ] Publish announcement blog post
 - [ ] Tweet announcement from aspnet account
-
+- [ ] Mark the release's milestone as done
