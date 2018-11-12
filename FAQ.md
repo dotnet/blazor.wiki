@@ -41,7 +41,6 @@ Blazor will support all of the features of a modern single page app framework:
 - Server-side rendering 
 - Full .NET debugging both in browsers and in the IDE
 - Rich IntelliSense and tooling
-- Ability to run on older (non-WebAssembly) browsers via asm.js
 - Publishing and app size trimming
 
 ### Q: Can I use Blazor without running .NET on the server?
@@ -82,7 +81,7 @@ Yes, [modern mobile browsers also support WebAssembly](https://caniuse.com/#sear
 
 ### Q: What about older browsers that don't support WebAssembly? For example, does Blazor work in IE?
 
-For older browsers that don't support WebAssembly Blazor will fallback to using an [asm.js](http://asmjs.org/) based .NET runtime. Using asm.js is slower and has a larger download size, but is still quite functional.
+For older browsers that don't support WebAssembly, we recommend running Blazor with server-side execution. This produces the same interactive client-side application feel, but with your components executed on the server and events proxied over a socket connection. This removes all the heavy load from the browser and allows excellent performance and compatibility with even the oldest browsers. Please note however that the default Blazor project templates do not include all the polyfills needed for Internet Explorer or some other older browsers, so if you need to support them, you'll need to reference suitable polyfill JS libraries ([example](https://polyfill.io/v2/docs/)).
 
 ### Q: Can I use .NET Standard libraries with Blazor?
 
