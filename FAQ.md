@@ -2,7 +2,7 @@
 
 Blazor is a single page web app framework built on .NET that runs in the browser via WebAssembly. 
 
-To see Blazor in action check out Steve Sanderson’s [prototype demo at NDC Oslo](https://www.youtube.com/watch?v=MiLAE6HMr10&feature=youtu.be&t=31m45s).
+To see Blazor in action check out Steve Sanderson’s [prototype demo at NDC London](https://youtu.be/0RfUPr0KrSM).
 
 ### Q: I'm new to .NET. What's .NET?
 
@@ -57,11 +57,11 @@ Blazor is inspired by existing modern single page app frameworks, like React, An
 
 ### Q: How can I try out Blazor?
 
-To build your first Blazor web app check out our [getting started guide](https://aka.ms/install-blazor).
+To build your first Blazor web app check out our [getting started guide](https://docs.microsoft.com/aspnet/core/blazor/get-started).
 
-### Q: Why is Blazor an "experimental" project?
+### Q: Is Blazor still experimental?
 
-Blazor is an experimental project because there are still lots of questions to answer about its viability and appeal. The purposes of this initial experimental phase is to work through the any outstanding technical issues, to gauge interest and to listen to feedback. While we are optimistic about Blazor's future, at this time Blazor is not a committed product and should be considered pre-alpha.
+Blazor is no in [official preview](https://devblogs.microsoft.com/aspnet/blazor-now-in-official-preview/) and is no longer experimental! Support for server-side Blazor will ship in .NET Core 3.0. Support for client-side Blazor on WebAssembly won't ship with .NET Core 3.0, but will ship some time later.
 
 ### Q: Is this Silverlight all over again?
 
