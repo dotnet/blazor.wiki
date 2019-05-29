@@ -61,7 +61,7 @@ To build your first Blazor web app check out our [getting started guide](https:/
 
 ### Q: Is Blazor still experimental?
 
-Blazor is no in [official preview](https://devblogs.microsoft.com/aspnet/blazor-now-in-official-preview/) and is no longer experimental! Support for server-side Blazor will ship in .NET Core 3.0. Support for client-side Blazor on WebAssembly won't ship with .NET Core 3.0, but will ship some time later.
+Blazor is now in [official preview](https://devblogs.microsoft.com/aspnet/blazor-now-in-official-preview/) and is no longer experimental! Support for server-side Blazor will ship in .NET Core 3.0. Support for client-side Blazor on WebAssembly won't ship with .NET Core 3.0, but will ship some time later.
 
 ### Q: Is this Silverlight all over again?
 
